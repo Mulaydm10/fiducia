@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420" role="img" aria-label="Fiducia controls how AI agents spend money, enforced on Solana">
+  <defs>
+    <pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#E3DCCB" stroke-width="1"/></pattern>
+    <clipPath id="c"><circle cx="1000" cy="205" r="150"/></clipPath>
+    <style>
+      .serif{font-family:'Instrument Serif','Iowan Old Style','Palatino Linotype',Georgia,serif}
+      .mono{font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
+      .tick{font-size:13px;fill:#F1ECE1;opacity:.22}
+      .scroll{animation:s 40s linear infinite}
+      @keyframes s{from{transform:translateX(0)}to{transform:translateX(-600px)}}
+      .up{opacity:0;animation:u .9s ease-out forwards}
+      @keyframes u{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+      .dot{animation:b 1.6s ease-in-out infinite}
+      @keyframes b{50%{opacity:.25}}
+      @media (prefers-reduced-motion:reduce){.scroll,.dot{animation:none}.up{animation:none;opacity:1}}
+    </style>
+  </defs>
+  <rect width="1280" height="420" fill="#F1ECE1"/>
+  <rect width="1280" height="420" fill="url(#g)"/>
+  <g stroke="#A99F87" stroke-width="1.2" fill="none"><path d="M24 44V24H44"/><path d="M1236 24H1256V44"/><path d="M24 376V396H44"/><path d="M1236 396H1256V376"/></g>
+  <g class="up" style="animation-delay:.1s">
+    <circle cx="96" cy="88" r="16" fill="#211E18"/><text x="96" y="95" text-anchor="middle" class="serif" font-style="italic" font-size="20" fill="#F1ECE1">f</text>
+    <text x="124" y="93" class="mono" font-size="14" letter-spacing="3.5" fill="#4E4A3F" font-weight="700">ROAD TO COLOSSEUM · 2026</text>
+  </g>
+  <text x="80" y="232" class="serif up" font-size="150" fill="#211E18" letter-spacing="-4" style="animation-delay:.3s">Fiduc<tspan font-style="italic">ia</tspan></text>
+  <text x="84" y="292" class="serif up" font-size="40" font-style="italic" fill="#4E4A3F" style="animation-delay:.6s">Controls how AI agents spend money.</text>
+  <text x="84" y="332" class="serif up" font-size="21" fill="#4E4A3F" style="animation-delay:.8s">Spending controls and escrow for AI agents, enforced on Solana.</text>
+  <g class="up" style="animation-delay:1s">
+    <rect x="84" y="352" width="246" height="34" rx="17" fill="#F9F6EE" stroke="#A99F87" stroke-dasharray="3 3"/>
+    <text x="207" y="374" text-anchor="middle" class="mono" font-size="14" fill="#211E18">fiducia-orpin.vercel.app</text>
+    <rect x="342" y="352" width="160" height="34" rx="17" fill="#211E18"/>
+    <circle class="dot" cx="364" cy="369" r="5" fill="#5BBF6A"/>
+    <text x="378" y="374" class="mono" font-size="14" fill="#F1ECE1">Live on devnet</text>
+  </g>
+  <line x1="1000" y1="30" x2="1000" y2="58" stroke="#211E18" stroke-width="1.5"/>
+  <line x1="1000" y1="352" x2="1000" y2="380" stroke="#211E18" stroke-width="1.5"/>
+  <line x1="822" y1="205" x2="850" y2="205" stroke="#211E18" stroke-width="1.5"/>
+  <line x1="1150" y1="205" x2="1178" y2="205" stroke="#211E18" stroke-width="1.5"/>
+  <circle cx="1000" cy="205" r="150" fill="#201D17"/>
+  <g clip-path="url(#c)" class="mono tick">
+    <g class="scroll">
+      <text x="840" y="92">approve_stage 5Nhc8QQV… · agent_spend 2jLv1HdB… · refused OverPerTxCap amt=2.000001 · deliver 3swDEf2k… · release uKK7ggQs… · approve_stage 5Nhc8QQV…</text>
+      <text x="780" y="126">refused OverPerTxCap amt=2.000001 · approve_stage 5Q8u4zSE… · deliver 3swDEf2k… · release uKK7ggQs… · agent_spend amt=1.00 · refused OverPerTxCap</text>
+      <text x="820" y="160">deliver 3swDEf2k… · release uKK7ggQs… · approve_stage 5Nhc8QQV… · agent_spend 2jLv1HdB… · refused OverPerTxCap amt=2.000001 · deliver 3swDEf2k…</text>
+      <text x="760" y="194">agent_spend amt=1.00 · refused OverPerTxCap amt=2.000001 · approve_stage 5Q8u4zSE… · deliver 3swDEf2k… · release uKK7ggQs… · agent_spend amt=1.00</text>
+      <text x="800" y="228">approve_stage 5Q8u4zSE… · deliver 3swDEf2k… · release uKK7ggQs… · agent_spend 2jLv1HdB… · refused OverPerTxCap · approve_stage 5Nhc8QQV…</text>
+      <text x="770" y="262">release uKK7ggQs… · agent_spend amt=1.00 · refused OverPerTxCap amt=2.000001 · approve_stage 5Nhc8QQV… · deliver 3swDEf2k… · release uKK7ggQs…</text>
+      <text x="830" y="296">refused OverPerTxCap · approve_stage 5Q8u4zSE… · agent_spend 2jLv1HdB… · deliver 3swDEf2k… · release uKK7ggQs… · refused OverPerTxCap</text>
+      <text x="790" y="330">agent_spend 2jLv1HdB… · deliver 3swDEf2k… · release uKK7ggQs… · approve_stage 5Nhc8QQV… · refused OverPerTxCap amt=2.000001 · agent_spend</text>
+    </g>
+  </g>
+  <text x="1000" y="200" text-anchor="middle" class="serif" font-size="58" fill="none" stroke="#F1ECE1" stroke-width="1.3">the chain</text>
+  <text x="1000" y="256" text-anchor="middle" class="serif" font-size="58" font-style="italic" fill="none" stroke="#F1ECE1" stroke-width="1.3">proves it</text>
+  <rect x="924" y="364" width="152" height="28" rx="14" fill="#211E18"/>
+  <text x="1000" y="383" text-anchor="middle" class="mono" font-size="12" letter-spacing="3" fill="#F1ECE1">ON-CHAIN VIEW</text>
+</svg>
